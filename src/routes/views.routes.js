@@ -43,6 +43,16 @@ const portfolioData = {
     // Array de Proyectos (el orden define la posición, el HBS alternará el layout)
     projectsData: [
         {
+            title: "Atelier Book",
+            description: "SaaS multi-tenant de reservas y gestión para salones de belleza, estudios de tatuaje y profesionales independientes. Cada negocio tiene su propio subdominio, panel de administración, equipo y portal de clientes.",
+            imageUrl: "/images/portada-atelierbook.png",
+            problem: "Muchos salones y estudios en Chile siguen agendando por WhatsApp, cuaderno o planillas: horarios que se pisan, clientes que no llegan, anticipos difíciles de controlar y nula visibilidad de cuánto factura el negocio.",
+            solution: "Atelier Book centraliza reservas online con disponibilidad real por profesional, anticipos y reembolsos vía Flow, saldo a favor, políticas de cancelación configurables, control de inasistencias, ausencias y bloqueos de agenda, reportes financieros con exportación a CSV, notificaciones por correo y un asistente con IA que agenda en conversación natural.",
+            tags: ["Node.js", "Express", "EJS", "Prisma", "PostgreSQL", "Tailwind CSS", "Flow", "Claude API", "Chart.js", "Vitest"],
+            liveDemoUrl: "https://atelierbook.cl",
+            repoUrl: ""
+        },
+        {
             title: "Mind Flow",
             description: "Aplicación web full stack de productividad enfocada en la gestión visual de ideas y tareas mediante un tablero Kanban con drag & drop, autenticación segura y experiencia moderna.",
             imageUrl: "/images/portada-mindflow.png",
@@ -90,15 +100,22 @@ const portfolioData = {
     stackData: {
         frontend: [
             { name: "HTML / CSS / JavaScript", icon: "layers" },
-            { name: "Tailwind CSS", icon: "palette" }
+            { name: "Tailwind CSS", icon: "palette" },
+            { name: "EJS / Handlebars (SSR)", icon: "description" },
+            { name: "Chart.js", icon: "bar_chart" }
         ],
         backend: [
             { name: "Node.js / Express", icon: "terminal" },
-            { name: "PostgreSQL / Sequelize", icon: "database" },
-            { name: "JWT Authentication", icon: "lock" },
-            { name: "REST API", icon: "api" }
+            { name: "PostgreSQL / Prisma / Sequelize", icon: "database" },
+            { name: "Autenticación JWT y sesiones", icon: "lock" },
+            { name: "REST API / Webhooks", icon: "api" },
+            { name: "Pagos con Flow", icon: "payments" },
+            { name: "IA con Claude API", icon: "smart_toy" },
+            { name: "Zod (validación)", icon: "verified_user" },
+            { name: "Vitest (unitarias e integración)", icon: "fact_check" },
+            { name: "Cron jobs (node-cron)", icon: "schedule" }
         ],
-        devops: "Git, CI/CD, Vercel",
+        devops: "Git, GitHub, CI/CD, Vercel, Render, Supabase, Cloudflare (DNS, R2), pnpm",
         design: "Figma, Motion, GIMP"
     },
 
