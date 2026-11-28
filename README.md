@@ -27,7 +27,6 @@ Una landing page moderna que funcione como presentación personal, mostrando:
 - **Tailwind CSS**
 - **Handlebars (hbs)** – renderizado del lado del servidor con partials
 - **Node.js + Express**
-- **PostgreSQL + Sequelize**
 - **Material Symbols y Font Awesome** (íconos)
 - **Git & GitHub**
 - **Vercel** (despliegue)
@@ -41,12 +40,10 @@ Una landing page moderna que funcione como presentación personal, mostrando:
 
 ## 📂 Estructura
 ```
-├── app.js                  # Punto de entrada: conexión a la DB y arranque del servidor
+├── app.js                  # Punto de entrada: arranque del servidor
 ├── server.js               # Configuración de Express y Handlebars
-├── config/db.js            # Conexión a PostgreSQL con Sequelize
 ├── public/                 # Archivos estáticos (imágenes, CSS, CV)
 └── src/
-    ├── models/             # Modelos de Sequelize
     ├── routes/             # Rutas y datos del portafolio
     └── views/              # Layout, vista principal y partials (.hbs)
 ```
@@ -67,9 +64,8 @@ cd portafolio-example
 ```bash
 pnpm install
 ```
-3. Crea un archivo `.env` en la raíz:
+3. (Opcional) Crea un archivo `.env` en la raíz para cambiar el puerto (por defecto 4000):
 ```env
-DB_URI=postgres://usuario:contraseña@localhost:5432/nombre_db
 PORT=4000
 ```
 4. Inicia el servidor en modo desarrollo:
